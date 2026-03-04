@@ -45,4 +45,5 @@ export default defineConfig({
       },
     ],
   },
+  base: "/react-vite-design-system-library",
 });
