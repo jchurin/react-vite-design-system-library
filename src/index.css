@@ -1,0 +1,513 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-hover: var(--accent-hover);
+  --color-background: var(--background);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-card-active: var(--card-active);
+  --color-card-highlight: var(--card-highlight);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-hover: var(--destructive-hover);
+  --color-destructive-active: var(--destructive-active);
+  --color-emphasis: var(--emphasis);
+  --color-emphasis-foreground: var(--emphasis-foreground);
+  --color-foreground: var(--foreground);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
+  --color-ring: var(--ring);
+  --color-ring-offset: var(--ring-offset);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-secondary-active: var(--secondary-active);
+  --color-outline: var(--outline);
+  --color-outline-foreground: var(--outline-foreground);
+  --color-outline-hover: var(--outline-hover);
+  --color-outline-active: var(--outline-active);
+  --color-outline-active-foreground: var(--outline-active-foreground);
+  --color-ghost-hover: var(--ghost-hover);
+  --color-ghost-active: var(--ghost-active);
+  --color-ghost-active-foreground: var(--ghost-active-foreground);
+  --color-link-foreground: var(--link-foreground);
+  --color-link-hover: var(--link-hover);
+  --color-link-active: var(--link-active);
+  --color-success: var(--success);
+  --color-success-background: var(--success-background);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-border: var(--success-border);
+  --color-success-ring: var(--success-ring);
+  --color-success-hover: var(--success-hover);
+  --color-success-active: var(--success-active);
+  --color-warning: var(--warning);
+  --color-warning-background: var(--warning-background);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-warning-border: var(--warning-border);
+  --color-warning-ring: var(--warning-ring);
+  --color-warning-hover: var(--warning-hover);
+  --color-warning-active: var(--warning-active);
+  --color-critical: var(--critical);
+  --color-critical-background: var(--critical-background);
+  --color-critical-foreground: var(--critical-foreground);
+  --color-critical-border: var(--critical-border);
+  --color-critical-ring: var(--critical-ring);
+  --color-critical-hover: var(--critical-hover);
+  --color-critical-active: var(--critical-active);
+  --color-caution: var(--caution);
+  --color-caution-background: var(--caution-background);
+  --color-caution-foreground: var(--caution-foreground);
+  --color-caution-border: var(--caution-border);
+  --color-caution-ring: var(--caution-ring);
+  --color-caution-hover: var(--caution-hover);
+  --color-caution-active: var(--caution-active);
+  --color-sidebar-background: var(--sidebar-background);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  :root {
+    /* colors */
+
+    --accent-foreground: #3730a3;
+    --accent: #ecedff;
+    --accent-hover: #312e81;
+    --background: #fafafa;
+    --border: #e4e4e7;
+    --card: #ffffff;
+    --card-active: #ffffff;
+    --card-foreground: #09090b;
+    --card-highlight: #fafafa;
+    --chart-1: #6366f1;
+    --chart-2: #a5b4fc;
+    --chart-3: #4338ca;
+    --chart-4: #e0e7ff;
+    --chart-5: #312e81;
+    --chart-alt-1: #22c55e;
+    --chart-alt-2: #86efac;
+    --chart-alt-3: #15803d;
+    --chart-alt-4: #dcfce7;
+    --chart-alt-5: #14532d;
+    --destructive-foreground: #fef2f2;
+    --destructive: #b91c1c;
+    --destructive-hover: #991b1b;
+    --destructive-active: #7f1d1d;
+    --emphasis-foreground: #282b03;
+    --emphasis: #e1f018;
+    --foreground: #18181b;
+    --input-background: #ffffff;
+    --input: #e4e4e7;
+    --muted-foreground: #71717a;
+    --muted: #f4f4f5;
+    --popover-foreground: #09090b;
+    --popover: #ffffff;
+    --primary: #4338ca;
+    --primary-foreground: #fafafa;
+    --primary-hover: #312e81;
+    --primary-active: #3730a3;
+    --ring-offset: #ffffff;
+    --ring: #18181b;
+    --secondary: #eef2ff;
+    --secondary-foreground: #4338ca;
+    --secondary-hover: #e0e7ff;
+    --secondary-active: #c7d2fe;
+    --outline: #ffffff;
+    --outline-foreground: #09090b;
+    --outline-hover: #f4f4f5;
+    --outline-active: #eef2ff;
+    --outline-active-foreground: #4338ca;
+    --ghost-hover: #f4f4f5;
+    --ghost-active: #eef2ff;
+    --ghost-active-foreground: #4338ca;
+    --link-foreground: #09090b;
+    --link-hover: #2563eb;
+    --link-active: #1d4ed8;
+
+    /* colors/system */
+
+    --caution: #f59e0b;
+    --caution-background: #fed7aa;
+    --caution-border: #fed7aa;
+    --caution-foreground: #7c2d12;
+    --caution-ring: #7c2d12;
+    --caution-hover: #d97706;
+    --caution-active: #b45309;
+    --critical: #dc2626;
+    --critical-background: #fee2e2;
+    --critical-border: #991b1b;
+    --critical-foreground: #991b1b;
+    --critical-ring: #7f1d1d;
+    --critical-hover: #b91c1c;
+    --critical-active: #991b1b;
+    --success: #16a34a;
+    --success-background: #dcfce7;
+    --success-border: #14532d;
+    --success-foreground: #14532d;
+    --success-ring: #14532d;
+    --success-hover: #15803d;
+    --success-active: #14532d;
+    --warning: #eab308;
+    --warning-background: #fef3c7;
+    --warning-border: #78350f;
+    --warning-foreground: #78350f;
+    --warning-ring: #78350f;
+    --warning-hover: #ca8a04;
+    --warning-active: #a16207;
+    --highlight-background: #eef2ff;
+    --highlight-border: #4338ca;
+    --highlight-foreground: #4338ca;
+    --highlight-ring: #4338ca;
+
+    /* Variables not in Figma's Airia DS */
+
+    --sidebar-accent: #f2f3f4;
+    --sidebar-background: #fafafa;
+    --sidebar-border: #e4e7ec;
+    --sidebar-foreground: #3f424e;
+    --sidebar-ring: #4299e1;
+  }
+
+  .dark {
+    /* colors */
+
+    --accent-foreground: #eef2ff;
+    --accent: #3730a3;
+    --accent-hover: #312e81;
+    --background: #18181b;
+    --border: #27272a;
+    --card: #09090b;
+    --card-active: #18181b;
+    --card-foreground: #fafafa;
+    --card-highlight: #18181b;
+    --chart-1: #6366f1;
+    --chart-2: #a5b4fc;
+    --chart-3: #4338ca;
+    --chart-4: #e0e7ff;
+    --chart-5: #312e81;
+    --chart-alt-1: #22c55e;
+    --chart-alt-2: #86efac;
+    --chart-alt-3: #15803d;
+    --chart-alt-4: #dcfce7;
+    --chart-alt-5: #14532d;
+    --destructive-foreground: #fef2f2;
+    --destructive: #b91c1c;
+    --destructive-hover: #991b1b;
+    --destructive-active: #7f1d1d;
+    --emphasis-foreground: #282b03;
+    --emphasis: #e1f018;
+    --foreground: #fafafa;
+    --input-background: #000000;
+    --input: #27272a;
+    --muted-foreground: #a1a1aa;
+    --muted: #27272a;
+    --popover-foreground: #fafafa;
+    --popover: #09090b;
+    --primary: #4f46e5;
+    --primary-foreground: #fafafa;
+    --primary-hover: #6366f1;
+    --primary-active: #3730a3;
+    --ring-offset: #ffffff;
+    --ring: #d4d4d8;
+    --secondary: #1e1b4b;
+    --secondary-foreground: #fafafa;
+    --secondary-hover: #312e81;
+    --secondary-active: #3730a3;
+    --outline: #18181b;
+    --outline-foreground: #fafafa;
+    --outline-hover: #27272a;
+    --outline-active: #a5b4fc;
+    --outline-active-foreground: #1e1b4b;
+    --ghost-hover: #27272a;
+    --ghost-active: #a5b4fc;
+    --ghost-active-foreground: #1e1b4b;
+    --link-foreground: #fafafa;
+    --link-hover: #3b82f6;
+    --link-active: #2563eb;
+
+    /* colors/system */
+
+    --caution: #f59e0b;
+    --caution-background: #fb923c;
+    --caution-border: #431407;
+    --caution-foreground: #431407;
+    --caution-ring: #9a3412;
+    --caution-hover: #f97316;
+    --caution-active: #ea580c;
+    --critical: #dc2626;
+    --critical-background: #f87171;
+    --critical-border: #f87171;
+    --critical-foreground: #450a0a;
+    --critical-ring: #7f1d1d;
+    --critical-hover: #ef4444;
+    --critical-active: #f87171;
+    --success: #22c55e;
+    --success-background: #86efac;
+    --success-border: #052e16;
+    --success-foreground: #052e16;
+    --success-ring: #052e16;
+    --success-hover: #4ade80;
+    --success-active: #86efac;
+    --warning: #fbbf24;
+    --warning-background: #fde68a;
+    --warning-border: #78350f;
+    --warning-foreground: #78350f;
+    --warning-ring: #78350f;
+    --warning-hover: #fcd34d;
+    --warning-active: #fde68a;
+    --highlight-background: #a5b4fc;
+    --highlight-border: #a5b4fc;
+    --highlight-foreground: #1e1b4b;
+    --highlight-ring: #3730a3;
+
+    /* Variables not in Figma's Airia DS */
+
+    --sidebar-accent: #25262e;
+    --sidebar-background: #17181c;
+    --sidebar-border: #25262e;
+    --sidebar-foreground: #f2f3f4;
+    --sidebar-ring: #4299e1;
+  }
+}
+
+.text-area-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.text-area-scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 6px;
+}
+
+.text-area-scroll::-webkit-scrollbar-thumb:hover {
+  background: #bdb8b8;
+}
+
+.text-area-scroll {
+  scrollbar-gutter: stable;
+}
+
+.underline-strike-through {
+  text-decoration: underline line-through;
+}
+
+:root {
+  --datagrid-padding: 40px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smooth: never;
+}
+
+@keyframes omni-gradient-float {
+  0% {
+    background-position: 0 80%;
+  }
+  25% {
+    background-position: 30% 100%;
+  }
+  50% {
+    background-position: 50% 85%;
+  }
+  75% {
+    background-position: 20% 70%;
+  }
+  100% {
+    background-position: 0 80%;
+  }
+}
+
+@keyframes dialogOverlayFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes dialogOverlayFadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes dialogSlideIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -25%);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -51%);
+    /* Overshoot */
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes dialogSlideOut {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, 100%);
+  }
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    var(--primary),
+    var(--primary-hover),
+    var(--primary)
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.animate-gradient {
+  animation: gradient-animation 3s ease infinite;
+}
+
+.omni-gradient-bg {
+  background:
+    radial-gradient(
+      ellipse 1200px 900px at 15% 120%,
+      #a8d8f0 0%,
+      #a8d8f0 10%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 1600px 1200px at 85% 140%,
+      #4a4fb8 0%,
+      #5b6dd9 5%,
+      #7b8ff0 25%,
+      transparent 85%
+    ),
+    radial-gradient(
+      ellipse 800px 650px at 95% 110%,
+      #4db8d4 0%,
+      #5bc9df 5%,
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 1000px 800px at 50% 130%,
+      #d0e8ff 0%,
+      transparent 75%
+    ),
+    linear-gradient(to top, #fafbff 0%, #ffffff 50%, #ffffff 100%);
+  background-size: 130% 130%;
+  animation: omni-gradient-float 8s ease-in-out infinite;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Disable infinite background animations */
+  .omni-gradient-bg {
+    animation: none;
+  }
+
+  .animate-gradient {
+    animation: none;
+  }
+
+  /* Reduce dialog slide animations to opacity-only */
+  @keyframes dialogSlideIn {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%);
+    }
+    100% {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  @keyframes dialogSlideOut {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+    }
+    to {
+      opacity: 0;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  /* Make overlay fades instant */
+  @keyframes dialogOverlayFadeIn {
+    0% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes dialogOverlayFadeOut {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+}
