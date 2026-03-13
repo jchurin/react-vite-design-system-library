@@ -1,14 +1,12 @@
 import React from "react";
-import { Slot as SlotPrimitive } from 'radix-ui';
+import * as ProgressPrimitive from "@radix-ui/react-progress";
 import { cn } from "../../../utils/styles";
 
-const { Progress: ProgressPrimitive } = SlotPrimitive;
-
 const Progress = React.forwardRef<
-  React.ElementRef<typeof ProgressPrimitive>,
-  React.ComponentPropsWithoutRef<typeof ProgressPrimitive>
+  React.ElementRef<typeof ProgressPrimitive.Root>,
+  React.ComponentPropsWithoutRef<typeof ProgressPrimitive.Root>
 >(({ className, value, ...props }, ref) => (
-  <ProgressPrimitive
+  <ProgressPrimitive.Root
     ref={ref}
     className={cn(
       "relative h-4 w-full overflow-hidden rounded-full bg-secondary",
@@ -16,12 +14,12 @@ const Progress = React.forwardRef<
     )}
     {...props}
   >
-    <SlotPrimitive.Indicator
+    <ProgressPrimitive.Indicator
       className="h-full w-full flex-1 bg-primary transition-all"
       style={{ transform: `translateX(-${100 - (value || 0)}%)` }}
     />
-  </ProgressPrimitive>
+  </ProgressPrimitive.Root>
 ));
-Progress.displayName = ProgressPrimitive.displayName;
+Progress.displayName = ProgressPrimitive.Root.displayName;
 
 export { Progress };

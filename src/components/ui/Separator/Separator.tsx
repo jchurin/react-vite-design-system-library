@@ -1,18 +1,16 @@
 import React from "react";
-import { Slot as SlotPrimitive } from 'radix-ui';
+import * as SeparatorPrimitive from "@radix-ui/react-separator";
 import { cn } from "../../../utils/styles";
 
-const { Separator: SeparatorPrimitive } = SlotPrimitive;
-
 const Separator = React.forwardRef<
-  React.ElementRef<typeof SeparatorPrimitive>,
-  React.ComponentPropsWithoutRef<typeof SeparatorPrimitive>
+  React.ElementRef<typeof SeparatorPrimitive.Root>,
+  React.ComponentPropsWithoutRef<typeof SeparatorPrimitive.Root>
 >(
   (
     { className, orientation = "horizontal", decorative = true, ...props },
     ref
   ) => (
-    <SeparatorPrimitive
+    <SeparatorPrimitive.Root
       ref={ref}
       decorative={decorative}
       orientation={orientation}
@@ -25,6 +23,6 @@ const Separator = React.forwardRef<
     />
   )
 );
-Separator.displayName = SeparatorPrimitive.displayName;
+Separator.displayName = SeparatorPrimitive.Root.displayName;
 
 export { Separator };
